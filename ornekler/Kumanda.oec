@@ -1,0 +1,274 @@
+{
+  "format": 8,
+  "info": {
+    "id": "01a297e4-456b-7380-a943-b4f2300d8e32",
+    "name": "Kumanda",
+    "description": "",
+    "company": "",
+    "creator": "UEK",
+    "date": "",
+    "revision": "A",
+    "properties": {
+      "project.iso_text_heights": "true"
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "name": "1",
+      "description": "Schematic",
+      "function": "",
+      "location": "",
+      "kind": "Schematic",
+      "symbols": [],
+      "wires": [],
+      "texts": [],
+      "shapes": []
+    },
+    {
+      "id": 2,
+      "name": "P01",
+      "description": "Schematic",
+      "function": "",
+      "location": "",
+      "kind": "Schematic",
+      "symbols": [
+        {
+          "id": 3,
+          "sym": "pot_24",
+          "pos": {
+            "x": 64.0,
+            "y": 36.0
+          },
+          "rot": 0,
+          "mirror": false,
+          "tag": "",
+          "label": "+24V",
+          "function_text": "",
+          "pins": [
+            "2"
+          ],
+          "block": 0
+        },
+        {
+          "id": 4,
+          "sym": "pb_no",
+          "pos": {
+            "x": 64.0,
+            "y": 64.0
+          },
+          "rot": 0,
+          "mirror": false,
+          "tag": "-S1",
+          "label": "",
+          "function_text": "",
+          "pins": [
+            "13",
+            "14"
+          ],
+          "block": 0
+        },
+        {
+          "id": 5,
+          "sym": "coil",
+          "pos": {
+            "x": 64.0,
+            "y": 100.0
+          },
+          "rot": 0,
+          "mirror": false,
+          "tag": "-K1",
+          "label": "",
+          "function_text": "",
+          "pins": [
+            "A1",
+            "A2"
+          ],
+          "block": 0
+        },
+        {
+          "id": 6,
+          "sym": "pot_0v",
+          "pos": {
+            "x": 64.0,
+            "y": 132.0
+          },
+          "rot": 2,
+          "mirror": false,
+          "tag": "",
+          "label": "0V",
+          "function_text": "",
+          "pins": [
+            "1"
+          ],
+          "block": 0
+        }
+      ],
+      "wires": [
+        {
+          "id": 7,
+          "a": {
+            "x": 64.0,
+            "y": 68.0
+          },
+          "b": {
+            "x": 64.0,
+            "y": 96.0
+          },
+          "color": "",
+          "cross_section": ""
+        },
+        {
+          "id": 8,
+          "a": {
+            "x": 64.0,
+            "y": 40.0
+          },
+          "b": {
+            "x": 64.0,
+            "y": 60.0
+          },
+          "color": "",
+          "cross_section": ""
+        },
+        {
+          "id": 9,
+          "a": {
+            "x": 64.0,
+            "y": 104.0
+          },
+          "b": {
+            "x": 64.0,
+            "y": 128.0
+          },
+          "color": "",
+          "cross_section": ""
+        }
+      ],
+      "texts": [
+        {
+          "id": 10,
+          "pos": {
+            "x": 84.0,
+            "y": 64.0
+          },
+          "text": "S1 - Test",
+          "size": 3.5
+        },
+        {
+          "id": 11,
+          "pos": {
+            "x": 84.0,
+            "y": 100.0
+          },
+          "text": "K1 - Role",
+          "size": 3.5
+        }
+      ],
+      "shapes": []
+    }
+  ],
+  "parts": [],
+  "devices": {},
+  "layout": {
+    "enclosures": [],
+    "wire_reserve": 100.0,
+    "ferrules": true,
+    "duct_fill_limit": 70.0,
+    "hardware": true
+  },
+  "cables": [],
+  "wire_numbering": {
+    "scheme": "Sequential",
+    "prefix": "",
+    "start": 1
+  },
+  "numbering": {
+    "counters": {
+      "device": {
+        "-K{n}": 2,
+        "-S{n}": 2
+      }
+    }
+  },
+  "potentials": [
+    {
+      "name": "L1",
+      "kind": "L",
+      "voltage": "400 V AC",
+      "color": "BK",
+      "cross_section": "2.5 mm²",
+      "description": ""
+    },
+    {
+      "name": "L2",
+      "kind": "L",
+      "voltage": "400 V AC",
+      "color": "BK",
+      "cross_section": "2.5 mm²",
+      "description": ""
+    },
+    {
+      "name": "L3",
+      "kind": "L",
+      "voltage": "400 V AC",
+      "color": "BK",
+      "cross_section": "2.5 mm²",
+      "description": ""
+    },
+    {
+      "name": "N",
+      "kind": "N",
+      "voltage": "230 V AC",
+      "color": "BU",
+      "cross_section": "2.5 mm²",
+      "description": ""
+    },
+    {
+      "name": "PE",
+      "kind": "Pe",
+      "voltage": "",
+      "color": "GNYE",
+      "cross_section": "2.5 mm²",
+      "description": ""
+    },
+    {
+      "name": "+24V",
+      "kind": "DcPlus",
+      "voltage": "24 V DC",
+      "color": "BU",
+      "cross_section": "0.75 mm²",
+      "description": ""
+    },
+    {
+      "name": "0V",
+      "kind": "DcMinus",
+      "voltage": "24 V DC",
+      "color": "BU",
+      "cross_section": "0.75 mm²",
+      "description": ""
+    }
+  ],
+  "wire_defaults": {
+    "color": "BU",
+    "cross_section": "0.75 mm²"
+  },
+  "forms": {},
+  "clients": [
+    {
+      "number": 0,
+      "name": "local"
+    }
+  ],
+  "names": [
+    {
+      "id": 12,
+      "name": "-K1"
+    },
+    {
+      "id": 13,
+      "name": "-S1"
+    }
+  ],
+  "next_id": 14
+}

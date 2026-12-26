@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project title="UEK Motor" version="0.100.0">
+  <diagram cols="17" colsize="60" rows="8" rowsize="80" author="qet-mcp" date="null" order="1" title="UEK Motor">
+    <elements>
+      <element uuid="{c10ca949-68cb-4d5e-ac80-c9c073182c90}" type="embed://import/motor_3ph.elmt" x="320" y="300" orientation="0" z="10" prefix="" freezeLabel="false">
+        <elementInformations>
+          <elementInformation show="1" name="label">-M1</elementInformation>
+        </elementInformations>
+        <dynamic_texts>
+          <dynamic_elmt_text keep_visual_rotation="true" uuid="{20eaad65-5426-476d-933b-60cae78e61d4}" text_width="-1" x="21" y="-12" frame="false" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="6" Halignment="AlignLeft" text_from="ElementInfo">
+            <text>-M1</text>
+            <info_name>label</info_name>
+          </dynamic_elmt_text>
+        </dynamic_texts>
+      </element>
+      <element uuid="{47f934fa-ee12-40e6-b7d8-b2393d075db2}" type="embed://import/motor_breaker_3p.elmt" x="320" y="120" orientation="0" z="10" prefix="" freezeLabel="false">
+        <elementInformations>
+          <elementInformation show="1" name="label">-Q1</elementInformation>
+        </elementInformations>
+        <dynamic_texts>
+          <dynamic_elmt_text z="29" text_from="ElementInfo" x="31" text_width="-1" frame="false" Halignment="AlignLeft" y="-17.8334" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" Valignment="AlignTop" uuid="{097e4744-2e36-4980-b595-d616408120ab}">
+            <text>-Q1</text>
+            <info_name>label</info_name>
+          </dynamic_elmt_text>
+        </dynamic_texts>
+      </element>
+    </elements>
+    <conductors>
+      <conductor element1="{47f934fa-ee12-40e6-b7d8-b2393d075db2}" terminal1="{21e3f305-551c-42a2-b215-6ae7acee3953}" element2="{c10ca949-68cb-4d5e-ac80-c9c073182c90}" terminal2="{fa49658e-170d-415d-8556-43ee3ef5a156}" type="multi" num="1" color="#000000" condsize="1" displaytext="1" x="0" y="0" freezeLabel="false" />
+      <conductor element1="{47f934fa-ee12-40e6-b7d8-b2393d075db2}" terminal1="{a4789b40-c323-4ff6-a93f-f1198af71a11}" element2="{c10ca949-68cb-4d5e-ac80-c9c073182c90}" terminal2="{25b65584-e2f6-4c45-9a60-8b5287289312}" type="multi" num="2" color="#000000" condsize="1" displaytext="1" x="0" y="0" freezeLabel="false" />
+      <conductor element1="{47f934fa-ee12-40e6-b7d8-b2393d075db2}" terminal1="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" element2="{c10ca949-68cb-4d5e-ac80-c9c073182c90}" terminal2="{1f50d3c6-4d98-41f8-b0d7-f30322bc7d01}" type="multi" num="3" color="#000000" condsize="1" displaytext="1" x="0" y="0" freezeLabel="false" />
+    </conductors>
+  </diagram>
+  <collection>
+    <category name="import">
+      <element name="motor_3ph.elmt">
+        <definition type="element" hotspot_y="37" link_type="simple" height="60" hotspot_x="25" width="60" version="0.90">
+          <uuid uuid="{2e2018e4-f4c7-4116-80ba-7c1b6012a539}" />
+          <names>
+            <name lang="fr">Moteur triphasé</name>
+            <name lang="ru">Трёхфазный эл. мотор</name>
+            <name lang="de">Drehstrom Motor</name>
+            <name lang="nl">Draaistroommotor</name>
+            <name lang="ar">محرّك ثلاثي الأوجه</name>
+            <name lang="es">Motor trifásico</name>
+            <name lang="it">Motore trifase</name>
+            <name lang="pl">Silnik trójfazowy</name>
+            <name lang="cs">Trojfázový motor</name>
+            <name lang="pt">Motor trifásico</name>
+            <name lang="en">Three-phase engine</name>
+          </names>
+          <elementInformations />
+          <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+          <description>
+            <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-15" y="-15" diameter="30" />
+            <arc antialias="true" angle="-80" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-14.5" y="-15.5" height="32" start="20" width="32" />
+            <text color="#000000" x="21" y="-24" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" text="W1" />
+            <text color="#000000" x="2" y="-24" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" text="V1" />
+            <text color="#000000" x="-6" y="0" font="Sans Serif,11,-1,5,50,0,0,0,0,0" rotation="0" text="M" />
+            <dynamic_text keep_visual_rotation="true" uuid="{1df13766-b38e-4417-9aac-1b5844595696}" text_width="-1" x="21" y="-12" frame="false" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" z="6" Halignment="AlignLeft" text_from="ElementInfo">
+              <text />
+              <info_name>label</info_name>
+            </dynamic_text>
+            <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x1="0" length1="1.5" y1="-30" y2="-15" end1="none" end2="none" x2="0" />
+            <polygon x3="-11" antialias="false" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-20" y1="-30" y2="-20" x2="-20" y3="-11" />
+            <polygon x3="11" antialias="false" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="20" y1="-30" y2="-20" x2="20" y3="-11" />
+            <text color="#000000" x="-19" y="-24" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" text="U1" />
+            <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x1="17" length1="1.5" y1="13" y2="13" end1="none" end2="none" x2="25" />
+            <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x1="18" length1="1.5" y1="15" y2="15" end1="none" end2="none" x2="24" />
+            <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x1="19.6115" length1="1.5" y1="17" y2="17" end1="none" end2="none" x2="22.4209" />
+            <polygon x3="21" antialias="false" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="18" y1="4" y2="6" x2="21" y3="13" />
+            <text color="#000000" x="-8" y="10" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" text="3" />
+            <arc antialias="true" angle="-180" style="line-style:normal;line-weight:normal;filling:none;color:black" x="4" y="4" height="4" start="0" width="4" />
+            <arc antialias="true" angle="-180" style="line-style:normal;line-weight:normal;filling:none;color:black" x="0" y="4" height="4" start="-180" width="4" />
+            <terminal type="Generic" uuid="{1f50d3c6-4d98-41f8-b0d7-f30322bc7d01}" orientation="n" x="20" y="-30" name="W1" />
+            <terminal type="Generic" uuid="{fa49658e-170d-415d-8556-43ee3ef5a156}" orientation="n" x="-20" y="-30" name="U1" />
+            <terminal type="Generic" uuid="{14bcbcca-193a-4564-a5b2-07b4fda7e862}" orientation="n" x="21" y="6" name="PE" />
+            <terminal type="Generic" uuid="{25b65584-e2f6-4c45-9a60-8b5287289312}" orientation="n" x="0" y="-30" name="V1" />
+          </description>
+        </definition>
+      </element>
+      <element name="motor_breaker_3p.elmt">
+        <definition width="60" height="60" type="element" hotspot_x="30" link_type="master" hotspot_y="34" version="0.90">
+          <uuid uuid="{131fb224-74fe-4961-9b97-23515f2b0735}" />
+          <names>
+            <name lang="cs">Čtyřpólový jistič</name>
+            <name lang="ar">قاطع رباعي القطبية</name>
+            <name lang="en">Circuit-breaker 3p</name>
+            <name lang="pl">Wyłącznik</name>
+            <name lang="es">Disyuntor termico magnetico en 3P</name>
+            <name lang="fr">Disjoncteur tretapolaire</name>
+            <name lang="de">Leitungsschutzschalter 3P</name>
+            <name lang="hu">Kismegszakító 3 pólusú</name>
+            <name lang="nl">Lastscheider 3</name>
+            <name lang="it">Int. Aut. Magneto-termico 3P</name>
+          </names>
+          <kindInformations>
+            <kindInformation name="type">protection</kindInformation>
+          </kindInformations>
+          <elementInformations />
+          <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+          <description>
+            <line y2="20" x1="-20" end2="none" x2="-20" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="15.5" antialias="false" />
+            <line y2="20" x1="0" end2="none" x2="0" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="15.5" antialias="false" />
+            <arc start="90" x="-24" width="8" height="5" angle="-180" style="line-style:normal;line-weight:normal;filling:none;color:black" y="10.5" antialias="true" />
+            <arc start="90" x="-4" width="8" height="5" angle="-180" style="line-style:normal;line-weight:normal;filling:none;color:black" y="10.5" antialias="true" />
+            <polygon y2="8" y5="3" x1="-20" x6="-20" y7="-20" x2="-20" x4="-15" y6="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="-15" y1="10.5" y4="3" x7="-25" antialias="true" x5="-20" y3="8" closed="false" />
+            <polygon y2="8" y5="3" x1="0" x6="0" y7="-20" x2="0" x4="5" y6="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="5" y1="10.5" y4="3" x7="-5" antialias="true" x5="0" y3="8" closed="false" />
+            <line y2="20" x1="20" end2="none" x2="20" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="15.5" antialias="false" />
+            <arc start="90" x="16" width="8" height="5" angle="-180" style="line-style:normal;line-weight:normal;filling:none;color:black" y="10.5" antialias="true" />
+            <line y2="-20" x1="-20" end2="none" x2="-20" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" />
+            <line y2="-18" x1="-18" end2="none" x2="-22" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-18" x1="-22" end2="none" x2="-18" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-20" x1="20" end2="none" x2="20" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" />
+            <line y2="-18" x1="22" end2="none" x2="18" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-18" x1="18" end2="none" x2="22" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-20" x1="0" end2="none" x2="0" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-30" antialias="false" />
+            <line y2="-18" x1="2" end2="none" x2="-2" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-18" x1="-2" end2="none" x2="2" length1="1.5" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-22" antialias="true" />
+            <line y2="-10" x1="-22.5" end2="none" x2="17.5" length1="1.5" length2="1.5" end1="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" y1="-10" antialias="false" />
+            <polygon y2="8" y5="3" x1="20" x6="20" y7="-20" x2="20" x4="25" y6="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x3="25" y1="10.5" y4="3" x7="15" antialias="true" x5="20" y3="8" closed="false" />
+            <dynamic_text z="29" text_from="ElementInfo" x="31" text_width="-1" frame="false" Halignment="AlignLeft" y="-17.8334" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" Valignment="AlignTop" uuid="{82564fdc-44aa-4248-aa42-1d90a5d8e2ca}">
+              <text />
+              <info_name>label</info_name>
+            </dynamic_text>
+            <terminal orientation="s" x="0" type="Generic" name="OUT.4" y="20" uuid="{a4789b40-c323-4ff6-a93f-f1198af71a11}" />
+            <terminal orientation="n" x="0" type="Generic" name="IN.3" y="-30" uuid="{89d723f7-c716-484d-a4ba-f93c484bed02}" />
+            <terminal orientation="s" x="20" type="Generic" name="OUT.6" y="20" uuid="{1a17b53e-9133-47a0-a2d2-7daf4774570b}" />
+            <terminal orientation="n" x="20" type="Generic" name="IN.5" y="-30" uuid="{eb28bc37-ffda-4536-bfef-121ab20126aa}" />
+            <terminal orientation="n" x="-20" type="Generic" name="IN.1" y="-30" uuid="{c6d852fa-ca97-4fd7-96f5-5a20ae72a50b}" />
+            <terminal orientation="s" x="-20" type="Generic" name="OUT.2" y="20" uuid="{21e3f305-551c-42a2-b215-6ae7acee3953}" />
+          </description>
+        </definition>
+      </element>
+    </category>
+  </collection>
+</project>

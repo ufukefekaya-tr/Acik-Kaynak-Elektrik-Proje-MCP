@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "openecraft": {
+      "command": "C:\\MCP\\OpenECraft\\openecraft-cli.exe",
+      "args": ["mcp"],
+      "env": { "OPENECRAFT_MCP_ROOT": "C:\\MCP\\ornekler" }
+    },
+    "qet": {
+      "command": "python",
+      "args": ["C:\\MCP\\qet_mcp.py"],
+      "env": { "QET_MCP_WORKSPACE": "C:\\MCP\\ornekler" }
+    }
+  }
+}

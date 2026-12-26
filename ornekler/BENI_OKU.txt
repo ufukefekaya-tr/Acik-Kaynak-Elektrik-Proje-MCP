@@ -1,0 +1,14 @@
+AÇIK KAYNAK ELEKTRİK ÇİZİMİ • UEK arşivinden örnekler
+26 Aralık 2026
+
+Önce AG_Ana_Dagitim.pdf dosyasının 3, 15 ve 17. sayfalarına bak. Tek hat, pano yerleşimi ve malzeme listesi aynı hazır projeye aittir. Aynı adı taşıyan .oec dosyası OpenECraft'ta düzenlenebilir. Yıldız-üçgen ve konveyör örnekleri sekizer sayfadır. Ofis kat planları 23 ve 24. sayfalardadır.
+
+OpenECraft • https://github.com/nilres/OpenECraft
+AG_Ana_Dagitim, Yildiz_Ucgen, Konveyor ve Ofis_Kat_Plani geliştiricinin hazır örnekleridir. Arşivde 0.1.6 sürümüyle MCP üzerinden açılıp dışa aktarılmıştır.
+Kumanda.oec 0.1.7 MCP ile üretilmiş basit bir buton ve bobin örneğidir. Yeniden okumada hata ve uyarı yoktur. İki elemana da ürün atanmamıştır.
+Tarayıcıdaki editör https://editor.openecraft.org/
+
+QElectroTech • https://github.com/qelectrotech/qelectrotech-source-mirror/tree/master/misc/qet-mcp
+UekMotor.qet dosyasını arşiv deneyinde https://github.com/jolinjo/qet-mcp oluşturmuştur. Şalterle motor arasındaki üç hat gösterilmiştir. Besleme ve PE eksiktir. QET masaüstü kabulü yapılmamıştır. Üçüncü taraf MCP kaynak kodu pakette yoktur.
+
+Bütün dosyalar eğitim ve yazılım incelemesi içindir. İmalat, enerjilendirme veya uygulama projesi olarak kullanılmaz. Kaynak arşivler 20–21 Aralık tarihlidir. Dosyalar MCP üzerinden okundu. Masaüstü arayüzleri bu kontrolde açılmadı.

@@ -1,0 +1,13 @@
+[mcp_servers.openecraft]
+command = 'C:\MCP\OpenECraft\openecraft-cli.exe'
+args = ["mcp"]
+
+[mcp_servers.openecraft.env]
+OPENECRAFT_MCP_ROOT = 'C:\MCP\ornekler'
+
+[mcp_servers.qet]
+command = "python"
+args = ['C:\MCP\qet_mcp.py']
+
+[mcp_servers.qet.env]
+QET_MCP_WORKSPACE = 'C:\MCP\ornekler'

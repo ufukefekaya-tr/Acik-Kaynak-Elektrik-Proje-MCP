@@ -1,0 +1,18 @@
+ELEKTRİK ÇİZİMLERİ    /    26 ARALIK 2026
+
+01   OpenECraft örnekleri
+Yazılımın beraberinde gelen dört hazır örnek MCP üzerinden açıldı, yerel .oec ve PDF biçiminde kaydedildi. Projeler yeniden açıldı. Fiyatlar ve parça verileri örnek amaçlıdır. Yazılım denetimi saha doğrulaması sayılmaz. Kontrol dosyalarında ayrıca bilgi mesajları yer alır.
+AG_Ana_Dagitim • industrial_main_distribution, 400 V. Tek hat s.3, dağıtım s.9–10, yerleşim s.15–16, malzeme s.17.
+Ofis_Kat_Plani • office_installation_plans. İki tesisat planı s.23–24.
+Konveyor • conveyor. I/O s.4, malzeme s.5, klemens s.6, montaj s.8.
+Yildiz_Ucgen • star_delta_starter. Hazır yıldız-üçgen örneği.
+Kaynak ve sürüm https://github.com/nilres/OpenECraft/releases/tag/v0.1.6
+Lisans metinleri pakete eklendi. Projeyi yerel uygulamada açmak için https://openecraft.org/ adresindeki kurulum seçeneklerini kullanabilirsin.
+
+02   Kumanda örneği
+Kumanda.oec dosyasında bir buton, bir bobin ve üç bağlantı bulunur. Bu örnek için ayrı PDF yoktur.
+
+03   QElectroTech motor örneği
+UekMotor.qet dosyasındaki iki elemanı ve üç iletkeni inceleyin. Malzeme listesi kanit/UekMotor_BOM.csv dosyasındadır. Besleme ve koruma iletkeni (PE) eksiktir.
+
+Dosyalar eğitim içindir. Uygulama veya enerjilendirme için kullanmayın.
